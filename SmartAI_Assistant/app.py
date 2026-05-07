@@ -5,7 +5,6 @@ import os
 load_dotenv()
 
 OPENROUTER_TOKEN = os.getenv("OPENROUTER_TOKEN")
-print("Token carregado:", OPENROUTER_TOKEN) 
 
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 
